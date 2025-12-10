@@ -43,7 +43,7 @@ export default function Home() {
       <Input
         label="Spread (%)"
         value={spread}
-        onChange={e => setSpread(e.target.value)}
+        onChange={(e: React.ChangeEvent<HTMLInputElement>) => setSpread(e.target.value)}
       />
 
       {/* RESULTADO */}
